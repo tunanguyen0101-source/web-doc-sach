@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: "Times New Roman";
+    font-size: 13px;
+    background-color: #fff8f0;
+    color: #493b32;
+    margin: 0;
+}
+header {
+    background-color: #8b6655;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+header h1 {
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+nav {
+    background-color: #ead7c7;
+    text-align: center;
+    padding: 15px;
+}
+nav a {
+    color: #493b32;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #b46b72;
+}
+.timkiem {
+    text-align: center;
+    padding: 20px;
+}
+input {
+    font-family: "Times New Roman";
+    font-size: 13px;
+    padding: 9px;
+    border: 1px solid #c9aa94;
+    border-radius: 5px;
+}
+.banner {
+    background-color: #f1dfd0;
+    text-align: center;
+    padding: 45px 15px;
+    margin: 15px;
+    border-radius: 12px;
+}
+.banner h2 {
+    font-size: 25px;
+    color: #805747;
+}
+.tieude {
+    text-align: center;
+    color: #805747;
+    margin: 35px;
+}
+.khungsach {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+}
+.sach {
+    background-color: white;
+    width: 200px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #d9c5b5;
+}
+.sach img {
+    width: 140px;
+    height: 200px;
+    object-fit: cover;
+}
+.sach a, .nutdoc {
+    display: inline-block;
+    background-color: #a87968;
+    color: white;
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.sach a:hover, .nutdoc:hover {
+    background-color: #805747;
+}
+.gioithieu {
+    background-color: #f1dfd0;
+    text-align: center;
+    padding: 30px;
+    margin-top: 35px;
+}
+.noidung {
+    background-color: white;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+.noidung img {
+    width: 180px;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+.danhgia {
+    background-color: #fff4e9;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+textarea {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    font-family: "Times New Roman";
+    font-size: 13px;
+}
+button {
+    background-color: #a87968;
+    color: white;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 5px;
+    font-family: "Times New Roman";
+    font-size: 13px;
+    cursor: pointer;
+}
+footer {
+    background-color: #8b6655;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
